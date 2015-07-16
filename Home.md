@@ -18,7 +18,7 @@ Welcome to the BreatheGym wiki!
 
 # 문서목록
 
-* 없음 아직
+* [[디비셋업하기]]
 
 # 링크
 
