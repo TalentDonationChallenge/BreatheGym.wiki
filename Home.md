@@ -19,6 +19,7 @@ Welcome to the BreatheGym wiki!
 # 문서목록
 
 * [[디비셋업하기]]
+* [[Error Display & Time Zone Setting]]
 
 # 링크
 
