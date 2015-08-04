@@ -21,7 +21,7 @@ Time Zone Setting
 같은 php.ini파일에서 이번에는 date로 검색해봅니다.
 아래와 같이 바꾸면 됩니다. Error Display와 다르게 검색하자마자 바로 뜰겁니다.
 
-[Date]
+[Date]  
 ; Defines the default timezone used by the date functions  
 date.timezone = Asia/Seoul  
 
